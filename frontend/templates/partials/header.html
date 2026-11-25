@@ -6,7 +6,7 @@
             <div id="menu-right" class="d-flex align-items-center" style="position: absolute; top: 15px; right: 40px; gap: 20px;">
                 {% get_current_language as LANGUAGE_CODE %}
                 {% get_current_language_bidi as LANGUAGE_BIDI %}
-                <a href="https://investorcloud.s3.amazonaws.com/IndustrialGate/InformesAnuales/IAS_2025_IG_VF_SN.pdf"
+                <a href="https://investorcloud.s3.amazonaws.com/IndustrialGate/InformesAnuales/{% if LANGUAGE_CODE == 'en' %}IAS_2025_IG_VF_ENG_SN.pdf{% else %}IAS_2025_IG_VF_SN.pdf{% endif %}"
                    target="_blank" rel="noopener" class="ig-report-btn">
                     <i class="fa fa-file-text-o"></i>
                     <span>{% if LANGUAGE_CODE == 'en' %}2025 Annual Report{% else %}Informe Anual 2025{% endif %}</span>
