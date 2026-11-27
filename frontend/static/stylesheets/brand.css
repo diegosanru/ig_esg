@@ -380,3 +380,44 @@ h1{
 .ig-cert__tag.is-silver{ background:#8A8D91; }
 .ig-cert__tag.is-teal{ background:var(--ig-teal); color:var(--ig-navy-2); }
 .ig-cert__name{ font-size:.86rem; color:var(--ig-ink); }
+
+/* --- Home: Nuestros pilares clave (tabs + tarjeta con CTA) --- */
+.ig-pillars{ background:#F5F7FA; padding:72px 0 80px; }
+.ig-pillars__tabs{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:0; border-bottom:1px solid var(--ig-hair); margin:8px 0 40px; padding:0; list-style:none; }
+.ig-pillars__tabs .nav-item{ margin:0; }
+.ig-pillars__tabs .nav-link{ position:relative; width:100%; display:flex; align-items:center; justify-content:center; background:none; border:0; border-radius:0; padding:18px 20px; color:var(--ig-muted); text-align:center; cursor:pointer; transition:color .2s ease, background-color .2s ease; }
+.ig-pillars__tabs .nav-link::after{ content:""; position:absolute; left:0; right:0; bottom:-1px; height:3px; background:var(--ig-teal); transform:scaleX(0); transform-origin:left; transition:transform .25s ease; }
+.ig-pillars__tabs .nav-link:hover{ color:var(--ig-ink); background:rgba(14,46,82,.03); }
+.ig-pillars__tabs .nav-link.active{ color:var(--ig-navy); background:none; }
+.ig-pillars__tabs .nav-link.active::after{ transform:scaleX(1); }
+.ig-pillars__tabs .nav-link:focus{ outline:none; }
+.ig-pillars__tabs .nav-link:focus-visible{ outline:2px solid var(--ig-teal); outline-offset:-2px; }
+.ig-pillars__label{ font-family:'RadioGrotesk',sans-serif; font-weight:700; font-size:1.05rem; text-transform:uppercase; letter-spacing:.04em; }
+
+.ig-pillars__card{ display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:48px; background:#fff; border-radius:12px; padding:40px; box-shadow:0 1px 2px rgba(14,46,82,.06), 0 12px 32px rgba(14,46,82,.08); }
+.ig-pillars__media img{ display:block; width:100%; height:auto; }
+.ig-pillars__title{ font-size:1.9rem; line-height:1.2; color:var(--ig-navy); margin:0 0 16px; padding-bottom:16px; position:relative; }
+.ig-pillars__title::after{ content:""; position:absolute; left:0; bottom:0; width:48px; height:3px; background:var(--ig-teal); }
+.ig-pillars__text{ color:var(--ig-ink); font-size:1rem; line-height:1.7; text-align:left; margin:0 0 28px; }
+.ig-pillars__cta{ padding:12px 24px; font-size:.85rem; }
+
+/* entrada suave del contenido al cambiar de pilar */
+.ig-pillars .tab-pane.active .ig-pillars__body{ animation:igPillarIn .45s ease both; }
+@keyframes igPillarIn{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
+
+@media (max-width:991px){
+  .ig-pillars__card{ grid-template-columns:1fr; gap:28px; padding:28px; }
+}
+@media (max-width:767px){
+  .ig-pillars{ padding:48px 0 56px; }
+  .ig-pillars__tabs{ grid-template-columns:repeat(2,1fr); margin-bottom:28px; }
+  .ig-pillars__tabs .nav-link{ padding:12px 14px 14px; }
+  .ig-pillars__label{ font-size:.9rem; }
+  .ig-pillars__card{ padding:20px; border-radius:10px; }
+  .ig-pillars__title{ font-size:1.5rem; }
+  .ig-pillars__cta{ display:block; text-align:center; }
+}
+@media (prefers-reduced-motion: reduce){
+  .ig-pillars__tabs .nav-link, .ig-pillars__tabs .nav-link::after{ transition:none; }
+  .ig-pillars .tab-pane.active .ig-pillars__body{ animation:none; }
+}

@@ -150,94 +150,83 @@
             </h2>
         </div>
     </div>-->
-    <section id="" class="py-5 bc-gray pb-5">
+    <section id="pilares" class="ig-pillars">
         <div class="container">
             <h1 class="title-effect tc-blue text-center">
                 Our key pillars
             </h1>
-            <ul class="nav nav-tabs d-flex flex-wrap justify-content-around plan-accion mb-5" id="cadena" role="tablist">
+            <ul class="nav ig-pillars__tabs" id="pilares-tabs" role="tablist">
                 <li class="nav-item" role="presentation">
-                    <button class="nav-link active w-100" id="tab1-tab" data-toggle="tab" data-target="#tab1" type="button" role="tab" aria-controls="home" aria-selected="false">
-                        Model ESG
+                    <button class="nav-link active" id="pilar1-tab" data-toggle="tab" data-target="#pilar1" type="button" role="tab" aria-controls="pilar1" aria-selected="true">
+                        <span class="ig-pillars__label">Model ESG</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
-                    <button class="nav-link w-100 show" id="tab2-tab" data-toggle="tab" data-target="#tab2" type="button" role="tab" aria-controls="profile" aria-selected="false">
-                        Environmental
+                    <button class="nav-link" id="pilar2-tab" data-toggle="tab" data-target="#pilar2" type="button" role="tab" aria-controls="pilar2" aria-selected="false">
+                        <span class="ig-pillars__label">Environmental</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
-                    <button class="nav-link w-100 show" id="tab3-tab" data-toggle="tab" data-target="#tab3" type="button" role="tab" aria-controls="profile" aria-selected="false">
-                        Social
+                    <button class="nav-link" id="pilar3-tab" data-toggle="tab" data-target="#pilar3" type="button" role="tab" aria-controls="pilar3" aria-selected="false">
+                        <span class="ig-pillars__label">Social</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
-                    <button class="nav-link w-100 show" id="tab4-tab" data-toggle="tab" data-target="#tab4" type="button" role="tab" aria-controls="profile" aria-selected="false">
-                        Governance
+                    <button class="nav-link" id="pilar4-tab" data-toggle="tab" data-target="#pilar4" type="button" role="tab" aria-controls="pilar4" aria-selected="false">
+                        <span class="ig-pillars__label">Governance</span>
                     </button>
                 </li>
-                
             </ul>
 
-            <div class="tab-content" id="myTabContent">
-                <div class="tab-pane fade active show" id="tab1" role="tabpanel" aria-labelledby="tab1-tab">
-                    <div class="row d-flex align-items-center flex-wrap">
-                        <div class="col-md-6">
-                            <div class="text-center">
-                                <img class="img-fluid" src="/static/images/imagen_home_modelo.png" width="800" height="1000">
-                            </div>
+            <div class="tab-content" id="pilares-content">
+                <div class="tab-pane fade active show" id="pilar1" role="tabpanel" aria-labelledby="pilar1-tab">
+                    <div class="ig-pillars__card">
+                        <div class="ig-pillars__media">
+                            <img src="/static/images/imagen_home_modelo.png" alt="" width="1292" height="459" loading="lazy">
                         </div>
-                        <div class="col-md-6">
-                            <p class="text-justify">
-                                At Industrial Gate, we understand that sustainability is not an add-on, but rather a strategic pillar for long-term growth. Therefore, we integrate Environmental, Social, and Governance (ESG) criteria across every stage of our business model, from investment assessment to daily operations, generating lasting value for investors, clients, and communities.  
-                            </p>
+                        <div class="ig-pillars__body">
+                            <h3 class="ig-pillars__title">Model ESG</h3>
+                            <p class="ig-pillars__text">At Industrial Gate, we understand that sustainability is not an add-on, but rather a strategic pillar for long-term growth. Therefore, we integrate Environmental, Social, and Governance (ESG) criteria across every stage of our business model, from investment assessment to daily operations, generating lasting value for investors, clients, and communities.</p>
+                            <a class="btn btn-primary btn-cta ig-pillars__cta" href="{% url 'materialidad' %}" aria-label="Learn more: Model ESG">Learn more</a>
                         </div>
                     </div>
                 </div>
-                <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="tab2-tab">
-                    <div class="row d-flex align-items-center flex-wrap">
-                        <div class="col-md-6">
-                            <p class="text-justify">
-                                Our environmental commitment is reflected in the development and management of industrial spaces with high energy efficiency, responsible water use, and certifications such as LEED and EDGE. We apply sustainable practices from the design stage of each project, incorporating technology and monitoring that allow us to reduce our environmental footprint and promote resilient infrastructure.
-                            </p>
+                <div class="tab-pane fade" id="pilar2" role="tabpanel" aria-labelledby="pilar2-tab">
+                    <div class="ig-pillars__card">
+                        <div class="ig-pillars__media">
+                            <img src="/static/images/imagen_home_ambiental.png" alt="" width="1292" height="459" loading="lazy">
                         </div>
-                        <div class="col-md-6">
-                            <div class="text-center">
-                                <img class="img-fluid" src="/static/images/imagen_home_ambiental.png" width="800" height="1000">
-                            </div>
+                        <div class="ig-pillars__body">
+                            <h3 class="ig-pillars__title">Environmental</h3>
+                            <p class="ig-pillars__text">Our environmental commitment is reflected in the development and management of industrial spaces with high energy efficiency, responsible water use, and certifications such as LEED and EDGE. We apply sustainable practices from the design stage of each project, incorporating technology and monitoring that allow us to reduce our environmental footprint and promote resilient infrastructure.</p>
+                            <a class="btn btn-primary btn-cta ig-pillars__cta" href="{% url 'ambiental' %}" aria-label="Learn more: Environmental">Learn more</a>
                         </div>
                     </div>
                 </div>
-                <div class="tab-pane fade" id="tab3" role="tabpanel" aria-labelledby="tab3-tab">
-                    <div class="row d-flex align-items-center flex-wrap">
-                        <div class="col-md-6">
-                            <div class="text-center">
-                                <img class="img-fluid" src="/static/images/imagen_home_social.png" width="800" height="1000">
-                            </div>
+                <div class="tab-pane fade" id="pilar3" role="tabpanel" aria-labelledby="pilar3-tab">
+                    <div class="ig-pillars__card">
+                        <div class="ig-pillars__media">
+                            <img src="/static/images/imagen_home_social.png" alt="" width="1292" height="459" loading="lazy">
                         </div>
-                        <div class="col-md-6">
-                            <p class="text-justify">
-                                We foster an inclusive, safe, and respectful work environment that supports the professional development of our employees. At the same time, we work with local communities to strengthen the social fabric through investment, job creation, and positive-impact projects in the areas where we operate.
-                            </p>
+                        <div class="ig-pillars__body">
+                            <h3 class="ig-pillars__title">Social</h3>
+                            <p class="ig-pillars__text">We foster an inclusive, safe, and respectful work environment that supports the professional development of our employees. At the same time, we work with local communities to strengthen the social fabric through investment, job creation, and positive-impact projects in the areas where we operate.</p>
+                            <a class="btn btn-primary btn-cta ig-pillars__cta" href="{% url 'responsabilidad_social' %}" aria-label="Learn more: Social">Learn more</a>
                         </div>
                     </div>
                 </div>
-                <div class="tab-pane fade" id="tab4" role="tabpanel" aria-labelledby="tab4-tab">
-                    <div class="row d-flex align-items-center flex-wrap">
-                        <div class="col-md-6">
-                            <p class="text-justify">
-                                Integrity and transparency are pillars of our operations. We have a strong corporate governance framework, supported by specialized committees, an ESG Policy, and a Code of Ethics that guides our decision-making. Through this framework, we strengthen the trust of our stakeholders and ensure responsible capital management.
-
-                            </p>
+                <div class="tab-pane fade" id="pilar4" role="tabpanel" aria-labelledby="pilar4-tab">
+                    <div class="ig-pillars__card">
+                        <div class="ig-pillars__media">
+                            <img src="/static/images/imagen_home_gobernanza.png" alt="" width="1292" height="459" loading="lazy">
                         </div>
-                        <div class="col-md-6">
-                            <div class="text-center">
-                                <img class="img-fluid" src="/static/images/imagen_home_gobernanza.png" width="800" height="1000">
-                            </div>
+                        <div class="ig-pillars__body">
+                            <h3 class="ig-pillars__title">Governance</h3>
+                            <p class="ig-pillars__text">Integrity and transparency are pillars of our operations. We have a strong corporate governance framework, supported by specialized committees, an ESG Policy, and a Code of Ethics that guides our decision-making. Through this framework, we strengthen the trust of our stakeholders and ensure responsible capital management.</p>
+                            <a class="btn btn-primary btn-cta ig-pillars__cta" href="{% url 'gobernanza' %}" aria-label="Learn more: Governance">Learn more</a>
                         </div>
                     </div>
                 </div>
-                
             </div>
         </div>
     </section>
